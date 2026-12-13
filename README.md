@@ -33,14 +33,8 @@ Double-click **`PrimoCalc.exe`** in the repository root to launch the GUI direct
 
 ### Option 2: Run from Source (Python 3.10+)
 
-**GUI Application:**
 ```bash
 python App/genshingachasm.py
-```
-
-**CLI Version:**
-```bash
-python "App/genshin algoritma.py"
 ```
 
 ---
@@ -88,10 +82,9 @@ pyinstaller --onefile --windowed --clean --name PrimoCalc --distpath . App/gensh
 
 ```text
 PrimoCalc/
-├── PrimoCalc.exe             # Standalone Windows executable (GUI)
+├── PrimoCalc.exe             # Standalone Windows executable
 ├── App/
-│   ├── genshingachasm.py     # Tkinter desktop GUI application
-│   └── genshin algoritma.py  # Command-line (CLI) simulator
+│   └── genshingachasm.py     # Tkinter desktop GUI application
 ├── LICENSE                   # MIT License
 └── README.md
 ```
