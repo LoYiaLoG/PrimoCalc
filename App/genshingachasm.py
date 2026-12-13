@@ -16,7 +16,7 @@ class GachaHackerProApp:
 
     def __init__(self, root):
         self.root = root
-        self.root.title("Gacha Hacker Pro V11.0 - Radiance Fix & Smart Query Edition")
+        self.root.title("PrimoCalc - Genshin Impact Wish Calculator")
         self.root.configure(bg="#111111")
         self.is_fullscreen = False
         self._is_dragging_resize = False
